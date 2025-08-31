@@ -1,0 +1,14 @@
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\bin\Debug\net9.0\Ejerciciotwo.exe
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\bin\Debug\net9.0\Ejerciciotwo.deps.json
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\bin\Debug\net9.0\Ejerciciotwo.runtimeconfig.json
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\bin\Debug\net9.0\Ejerciciotwo.dll
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\bin\Debug\net9.0\Ejerciciotwo.pdb
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.AssemblyInfoInputs.cache
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.AssemblyInfo.cs
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.csproj.CoreCompileInputs.cache
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.dll
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\refint\Ejerciciotwo.dll
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.pdb
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\Ejerciciotwo.genruntimeconfig.cache
+C:\Users\MT\Desktop\Ejercicios\Ejercicio sesion 3\Ejerciciotwo\obj\Debug\net9.0\ref\Ejerciciotwo.dll
